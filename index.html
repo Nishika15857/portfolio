@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nishika | Computer Science Student</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="dark-mode"> <!-- Defaulting to dark mode for premium feel -->
+    
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Background Animated Shapes -->
+    <div class="bg-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <!-- Navbar -->
+    <header id="header">
+        <nav class="navbar">
+            <a href="#home" class="logo">Nishika<span>.</span></a>
+            <div class="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+                    <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </div>
+            <div class="nav-controls">
+                <button id="theme-toggle" aria-label="Toggle Dark/Light Mode">
+                    <i class="fas fa-sun"></i>
+                </button>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Home / Hero Section -->
+        <section id="home" class="home section">
+            <div class="home-container container">
+                <div class="home-content reveal">
+                    <h2 class="subtitle">Hello, I am</h2>
+                    <h1 class="title">Nishika</h1>
+                    <h3 class="tagline">Computer Science Student | <span class="typing-text">Developer</span></h3>
+                    <p class="description">
+                        I am a passionate student who loves building projects and learning new technologies. Passionate Learner | Future Developer.
+                    </p>
+                    <div class="home-btns">
+                        <a href="#projects" class="btn btn-primary">View Projects</a>
+                        <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                    </div>
+                </div>
+                <div class="home-img reveal">
+                    <!-- Placeholder for the user's photo -->
+                    <img src="assets/profile.jpg" alt="Nishika Profile Photo" onerror="this.src='https://via.placeholder.com/400x400/2a2a35/ffffff?text=Nishika'">
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section">
+            <div class="container relative">
+                <h2 class="section-title reveal">About Me</h2>
+                <div class="about-content glass-card reveal">
+                    <p>
+                        I am a Computer Science student with a strong interest in programming and problem solving. I enjoy working on data structure-based projects and continuously improving my technical skills. My goal is to leverage technology to build efficient and scalable solutions while constantly exploring new horizons in the world of software development.
+                    </p>
+                    <div class="resume-wrapper">
+                        <a href="#" class="btn btn-primary btn-resume" download><i class="fas fa-download"></i> Download Resume</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section">
+            <div class="container">
+                <h2 class="section-title reveal">My Skills</h2>
+                <div class="skills-grid">
+                    <!-- Skill 1 -->
+                    <div class="skill-card glass-card reveal">
+                        <div class="skill-info">
+                            <h3>C Programming</h3>
+                            <span>90%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <span class="progress" data-width="90%"></span>
+                        </div>
+                    </div>
+                    <!-- Skill 2 -->
+                    <div class="skill-card glass-card reveal">
+                        <div class="skill-info">
+                            <h3>Data Structures</h3>
+                            <span>85%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <span class="progress" data-width="85%"></span>
+                        </div>
+                    </div>
+                    <!-- Skill 3 -->
+                    <div class="skill-card glass-card reveal">
+                        <div class="skill-info">
+                            <h3>HTML & CSS</h3>
+                            <span>95%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <span class="progress" data-width="95%"></span>
+                        </div>
+                    </div>
+                    <!-- Skill 4 -->
+                    <div class="skill-card glass-card reveal">
+                        <div class="skill-info">
+                            <h3>JavaScript</h3>
+                            <span>80%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <span class="progress" data-width="80%"></span>
+                        </div>
+                    </div>
+                    <!-- Skill 5 -->
+                    <div class="skill-card glass-card reveal">
+                        <div class="skill-info">
+                            <h3>Problem Solving</h3>
+                            <span>85%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <span class="progress" data-width="85%"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section">
+            <div class="container">
+                <h2 class="section-title reveal">My Projects</h2>
+                <div class="projects-grid">
+                    
+                    <!-- Project 1 -->
+                    <div class="project-card glass-card reveal">
+                        <div class="project-content">
+                            <div class="project-icon">
+                                <i class="fas fa-shopping-cart"></i>
+                            </div>
+                            <h3 class="project-title">Shopping Cart System</h3>
+                            <p class="project-desc">A dynamic shopping cart implementation utilizing linked list data structures for flexible and efficient item management.</p>
+                            <div class="project-tags">
+                                <span>C</span>
+                                <span>Linked List</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn-small">View Project</a>
+                                <a href="#" class="btn-small btn-outline">View Code</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card glass-card reveal">
+                        <div class="project-content">
+                            <div class="project-icon">
+                                <i class="fas fa-address-book"></i>
+                            </div>
+                            <h3 class="project-title">Contact Book System</h3>
+                            <p class="project-desc">A fast and robust contact search and management application utilizing binary search techniques for optimal performance.</p>
+                            <div class="project-tags">
+                                <span>C++</span>
+                                <span>Binary Search</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn-small">View Project</a>
+                                <a href="#" class="btn-small btn-outline">View Code</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card glass-card reveal">
+                        <div class="project-content">
+                            <div class="project-icon">
+                                <i class="fas fa-history"></i>
+                            </div>
+                            <h3 class="project-title">Browser History System</h3>
+                            <p class="project-desc">A simulation of web browser navigation (forward and backward) implemented using Stack data structures.</p>
+                            <div class="project-tags">
+                                <span>Data Structures</span>
+                                <span>Stack</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn-small">View Project</a>
+                                <a href="#" class="btn-small btn-outline">View Code</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4 -->
+                    <div class="project-card glass-card reveal">
+                        <div class="project-content">
+                            <div class="project-icon">
+                                <i class="fas fa-music"></i>
+                            </div>
+                            <h3 class="project-title">Playlist Shuffle System</h3>
+                            <p class="project-desc">An intuitive music playlist manager featuring shuffle capabilities and bidirectional navigation using a doubly linked list.</p>
+                            <div class="project-tags">
+                                <span>C/C++</span>
+                                <span>Doubly Linked List</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn-small">View Project</a>
+                                <a href="#" class="btn-small btn-outline">View Code</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section">
+            <div class="container">
+                <h2 class="section-title reveal">Contact Me</h2>
+                <div class="contact-container">
+                    <div class="contact-info glass-card reveal">
+                        <h3>Get In Touch</h3>
+                        <p>I am always available for a chat. Let's build something awesome together!</p>
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>nishika@example.com</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-location-dot"></i>
+                            <span>Global Network</span>
+                        </div>
+                        <div class="social-links">
+                            <a href="#" aria-label="LinkedIn" class="social-btn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" aria-label="GitHub" class="social-btn"><i class="fab fa-github"></i></a>
+                            <a href="#" aria-label="Email" class="social-btn"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </div>
+                    
+                    <form id="contact-form" class="contact-form glass-card reveal">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name">
+                            <span class="error-msg" id="name-error">Name is required</span>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email">
+                            <span class="error-msg" id="email-error">Please enter a valid email</span>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" placeholder="Your Message"></textarea>
+                            <span class="error-msg" id="msg-error">Message cannot be empty</span>
+                        </div>
+                        <button type="submit" class="btn btn-primary submit-btn">Send Message <i class="fas fa-paper-plane"></i></button>
+                        <div id="form-success" class="success-msg">Message sent successfully!</div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; <span id="year"></span> Nishika. All rights reserved.</p>
+            <p class="footer-tagline">Passionate Learner | Future Developer</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#home" id="back-to-top" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
